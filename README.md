@@ -1,5 +1,7 @@
 # Jailrunner — a hardened runner for untrusted code
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/jailrunner/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/jailrunner)
+
 <!-- at-a-glance -->
 > **Executes untrusted code in a throwaway container that is *proven* to contain it.**  
 > **Result:** Self-asserting proof harness: read-only root, blocked egress, CPU/mem/pid caps, and a default-deny seccomp allowlist — each failure demonstrated on a real run.  
